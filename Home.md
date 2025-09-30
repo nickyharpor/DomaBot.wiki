@@ -8,6 +8,12 @@ Let's dive into some of the features and learn more about the functionalities of
 
 DomaBot has been designed to be easily translated into other languages. Currently, it supports six languages, all you have to do in order to add a new language is translating a standard `.po` file.
 
+## Concise and Intuitive UX
+
+![main_menu](https://github.com/user-attachments/assets/6fb23cee-6efb-499b-8b3d-f25e7910fa90)
+
+It's super easy to find the action you just need to do. No complex procedures. No technical words. No ambiguous navigation. You can't get confused or lost in DomaBot! 
+
 ## Built-in AI Consultant
 
 ![ai_consult](https://github.com/user-attachments/assets/bdd7e209-08de-4687-b182-70bc323ba5cb)
@@ -43,3 +49,15 @@ Once you found the domain you're looking for, you have plenty of options in Doma
 ![recent_activities](https://github.com/user-attachments/assets/32e7ddb1-e7f7-40f7-80ca-3c280035f279)
 
 Curious to know more about a domain? When did it get tokenized? When does it expire? Who claimed it? Check out what's happening on the network for a specific domain.
+
+## Subscribe to Domain Events
+
+![subscribe](https://github.com/user-attachments/assets/7bcf3c97-0bc3-47ef-aa01-d28a5af40b55)
+
+You like to get notified of new events for a domain? Simply tap on subscribe for that domain, and you're all set.
+
+## View Offers
+
+![view_offers](https://github.com/user-attachments/assets/75d1ff7b-f9ae-4eb1-b957-a7bf6b83c8b4)
+
+Viewing the offers made so far to buy a domain is as easy as tapping on a button right in your Telegram app.
