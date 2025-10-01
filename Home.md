@@ -56,6 +56,24 @@ Curious to know more about a domain? When did it get tokenized? When does it exp
 
 You like to get notified of new events for a domain? Simply tap on subscribe for that domain, and you're all set.
 
+## Manage Subscriptions
+
+![subscription_list](https://github.com/user-attachments/assets/dc5a05e5-7207-448a-9ea1-1846156dde65)
+
+Manage your subscriptions in one place.
+
+## Unsubscribe from a Domain Events
+
+![remove_subscription](https://github.com/user-attachments/assets/4dd949fe-be4b-4772-b4a3-849de8de362d)
+
+Remove subscriptions that you don't need anymore.
+
+## Receive Notifications
+
+![notification](https://github.com/user-attachments/assets/eeffed7f-b258-4efa-8470-caa434a2d5bd)
+
+When you're subscribed to a domain, you'll receive events happening to it immediately. You won't miss anything anymore.
+
 ## View Offers
 
 ![view_offers](https://github.com/user-attachments/assets/75d1ff7b-f9ae-4eb1-b957-a7bf6b83c8b4)
